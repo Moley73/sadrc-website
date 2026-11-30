@@ -1,20 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://skegnessrunningclub.co.uk/</loc>
-    <lastmod>2026-03-03</lastmod>
+    <loc>https://skegnessanddistrictrc.org/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://skegnessrunningclub.co.uk/about</loc>
-    <lastmod>2026-03-03</lastmod>
+    <loc>https://skegnessanddistrictrc.org/about</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://skegnessrunningclub.co.uk/join</loc>
-    <lastmod>2026-03-03</lastmod>
+    <loc>https://skegnessanddistrictrc.org/join</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://skegnessanddistrictrc.org/running-club/skegness</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://skegnessanddistrictrc.org/running-club/boston</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://skegnessanddistrictrc.org/running-club/spilsby</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://skegnessanddistrictrc.org/running-club/horncastle</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

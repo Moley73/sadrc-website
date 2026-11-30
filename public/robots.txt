@@ -1,6 +1,6 @@
-# Allow all web crawlers
+# Allow all crawlers
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://skegnessrunningclub.co.uk/sitemap.xml
+Sitemap: https://skegnessanddistrictrc.org/sitemap.xml

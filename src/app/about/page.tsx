@@ -74,12 +74,12 @@ export default function About() {
             
             <div className="flex items-center my-6">
               <div className="flex-grow h-px bg-gray-700"></div>
-              <div className="mx-4 text-gray-500">2025</div>
+              <div className="mx-4 text-gray-500">Today</div>
               <div className="flex-grow h-px bg-gray-700"></div>
             </div>
             
             <p className="text-lg">
-              Fast forward to 2025 Skegness club night is run by Andy and Helena now at the Links Hotel and the Spilsby, Boston, and Horncastle groups are led by a group of extremely dedicated Run Leaders. For more information about these groups and their leaders, please look on our website.
+              Today the Skegness club night is run by Andy and Helena at the Links Hotel, and the Spilsby, Boston and Horncastle groups are led by a group of extremely dedicated Run Leaders. See our <a href="/running-club/skegness" className="text-sadrc-orange hover:underline">Skegness</a>, <a href="/running-club/boston" className="text-sadrc-orange hover:underline">Boston</a>, <a href="/running-club/spilsby" className="text-sadrc-orange hover:underline">Spilsby</a> and <a href="/running-club/horncastle" className="text-sadrc-orange hover:underline">Horncastle</a> pages for times and meeting points.
             </p>
             
             <h3 className="text-2xl font-semibold text-sadrc-orange mb-4">Club Activities</h3>

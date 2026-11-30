@@ -21,10 +21,10 @@ export default function Footer() {
           <div>
             <h3 className="text-xl font-bold text-sadrc-orange mb-4">Training Times</h3>
             <ul className="space-y-2 text-gray-400">
-              <li>Monday: 6:30 PM - Horncastle</li>
-              <li>Tuesday: 6:30 PM - Spilsby</li>
-              <li>Thursday: 6:30 PM - Skegness</li>
-              <li>Thursday: 6:30 PM - Boston</li>
+              <li><a href="/running-club/horncastle" className="hover:text-sadrc-orange transition-colors">Monday: 6:30 PM - Horncastle</a></li>
+              <li><a href="/running-club/spilsby" className="hover:text-sadrc-orange transition-colors">Tuesday: 6:30 PM - Spilsby</a></li>
+              <li><a href="/running-club/skegness" className="hover:text-sadrc-orange transition-colors">Thursday: 6:30 PM - Skegness</a></li>
+              <li><a href="/running-club/boston" className="hover:text-sadrc-orange transition-colors">Thursday: 6:30 PM - Boston</a></li>
             </ul>
           </div>
 
