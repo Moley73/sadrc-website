@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { clubLocations, SITE_URL } from '@/data/locations';
+import { baseOpenGraph, baseTwitter, clubLocations, SITE_URL } from '@/data/locations';
 
 export const dynamicParams = false;
 
@@ -20,8 +20,8 @@ export function generateMetadata({ params }: { params: { town: string } }): Meta
     title,
     description,
     alternates: { canonical: `/running-club/${loc.slug}` },
-    openGraph: { title, description, url: `/running-club/${loc.slug}`, images: [loc.image] },
-    twitter: { title, description, images: [loc.image] },
+    openGraph: { ...baseOpenGraph, title, description, url: `/running-club/${loc.slug}`, images: [loc.image] },
+    twitter: { ...baseTwitter, title, description, images: [loc.image] },
   };
 }
 

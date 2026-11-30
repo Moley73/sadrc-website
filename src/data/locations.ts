@@ -13,6 +13,19 @@ export interface ClubLocation {
 
 export const SITE_URL = 'https://skegnessanddistrictrc.org';
 
+// Next.js replaces (not merges) a parent's openGraph/twitter, so pages spread these in
+export const baseOpenGraph = {
+  type: 'website' as const,
+  siteName: 'Skegness and District Running Club',
+  locale: 'en_GB',
+  images: ['/images/hero/running-hero.jpg'],
+};
+
+export const baseTwitter = {
+  card: 'summary_large_image' as const,
+  images: ['/images/hero/running-hero.jpg'],
+};
+
 export const clubLocations: ClubLocation[] = [
   {
     slug: 'skegness',
