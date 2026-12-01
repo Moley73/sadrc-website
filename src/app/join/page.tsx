@@ -13,7 +13,7 @@ export default function JoinUs() {
       <div className="relative h-[40vh] min-h-[300px]">
         <Image
           src="/images/hero/running-hero.jpg"
-          alt="Runners at sunset"
+          alt="Skegness and District Running Club runners in Lincolnshire"
           width={1920}
           height={1080}
           className="absolute inset-0 object-cover w-full h-full"

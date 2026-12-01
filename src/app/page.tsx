@@ -138,6 +138,12 @@ const LocationCard = ({ location }: { location: LocationType }) => {
           <FaDirections className="mr-2" />
           Get Directions
         </a>
+        <a
+          href={`/running-club/${name.toLowerCase()}`}
+          className="block text-center text-sm text-gray-300 hover:text-sadrc-orange mt-3"
+        >
+          Running club in {name} &rarr;
+        </a>
       </div>
     </article>
   );

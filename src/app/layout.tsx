@@ -12,13 +12,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Running Club Skegness, Boston, Spilsby & Horncastle | SADRC',
-  description: 'Join Skegness and District Running Club - your local running club in Skegness, Boston, Spilsby and Horncastle. Weekly group runs, England Athletics affiliated. Running club near me in Lincolnshire. All abilities welcome, £10/year membership.',
+  metadataBase: new URL('https://skegnessanddistrictrc.org'),
+  title: 'Running Club in Skegness, Boston, Spilsby & Horncastle, Lincolnshire | SADRC',
+  description: 'Skegness and District Running Club: friendly, England Athletics affiliated running club in Lincolnshire with weekly group runs in Skegness, Boston, Spilsby and Horncastle. All abilities welcome, £10 a year.',
   keywords: 'running club Skegness, running club Boston Lincolnshire, running club Spilsby, running club Horncastle, Skegness runners, Boston runners, Spilsby running group, Horncastle running club, running club near me Lincolnshire, Lincolnshire running club, England Athletics club, SADRC, Skegness and District Running Club, local running club, running groups Lincolnshire, parkrun club',
   authors: [{ name: 'Skegness and District Running Club' }],
   openGraph: {
     type: 'website',
-    url: 'https://skegnessrunningclub.co.uk',
+    url: '/',
     title: 'Running Club Skegness, Boston, Spilsby & Horncastle | SADRC',
     siteName: 'Skegness and District Running Club',
     description: 'Join your local running club in Skegness, Boston, Spilsby and Horncastle. Weekly group runs, England Athletics affiliated. All abilities welcome.',
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
   },
   manifest: '/site.webmanifest',
   alternates: {
-    canonical: 'https://skegnessrunningclub.co.uk',
+    canonical: '/',
   },
 };
 
@@ -59,8 +60,8 @@ export default function RootLayout({
               "@type": "SportsClub",
               "name": "Skegness and District Running Club",
               "alternateName": "SADRC",
-              "url": "https://skegnessrunningclub.co.uk",
-              "logo": "https://skegnessrunningclub.co.uk/images/locations/Logo.avif",
+              "url": "https://skegnessanddistrictrc.org",
+              "logo": "https://skegnessanddistrictrc.org/android-chrome-512x512.png",
               "description": "Running club in Skegness, Boston, Spilsby and Horncastle, Lincolnshire. Weekly group runs for all abilities. England Athletics affiliated.",
               "sport": "Running",
               "address": {
@@ -158,25 +159,19 @@ export default function RootLayout({
                   "@type": "OpeningHoursSpecification",
                   "dayOfWeek": "Monday",
                   "opens": "18:30",
-                  "closes": "19:30",
-                  "validFrom": "2027-01-01",
-                  "validThrough": "2027-12-31"
+                  "closes": "19:30"
                 },
                 {
                   "@type": "OpeningHoursSpecification",
                   "dayOfWeek": "Tuesday",
                   "opens": "18:30",
-                  "closes": "19:30",
-                  "validFrom": "2027-01-01",
-                  "validThrough": "2027-12-31"
+                  "closes": "19:30"
                 },
                 {
                   "@type": "OpeningHoursSpecification",
                   "dayOfWeek": "Thursday",
                   "opens": "18:30",
-                  "closes": "19:30",
-                  "validFrom": "2027-01-01",
-                  "validThrough": "2027-12-31"
+                  "closes": "19:30"
                 }
               ],
               "memberOf": {
@@ -189,8 +184,6 @@ export default function RootLayout({
                 "description": "Annual running club membership for all abilities",
                 "price": "10",
                 "priceCurrency": "GBP",
-                "validFrom": "2027-04-01",
-                "validThrough": "2028-03-31",
                 "availability": "https://schema.org/InStock"
               },
               "email": "infosadrc@mail.com",
