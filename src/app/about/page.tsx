@@ -93,8 +93,7 @@ export default function About() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <p className="font-medium mb-1">Date and Time</p>
-                  <p>Sunday, 14th September 2025</p>
-                  <p>10:00 am</p>
+                  <p>2027 date to be confirmed</p>
                   <p className="mt-4 font-medium mb-1">Event Enquiries</p>
                   <p><a href="mailto:bolingbrokebreaker@gmail.com" className="text-sadrc-orange hover:underline">bolingbrokebreaker@gmail.com</a></p>
                 </div>
@@ -103,7 +102,6 @@ export default function About() {
                   <p>Ramsden Village Hall</p>
                   <p>Keal Hill, Old Bolingbroke</p>
                   <p>Spilsby, Lincolnshire, PE23 4EY</p>
-                  <p className="mt-4"><a href="https://bookitzone.com/bolingbrokebreaker/zNjFFX?fbclid=IwY2xjawMUQnRleHRuA2FlbQIxMQABHrumySSCkLXVYqJUlGWRvB2mlI7p3a2DVG9Vbuy2gi0lWOnma7lSd-UFuv88_aem_w6KvnHWDh4SVEuUIiCpAFg" target="_blank" rel="noopener noreferrer" className="bg-sadrc-orange hover:bg-sadrc-orange/80 text-white px-4 py-2 rounded-md inline-flex items-center transition-colors">Register Now <span className="ml-2">→</span></a></p>
                 </div>
               </div>
             </div>
